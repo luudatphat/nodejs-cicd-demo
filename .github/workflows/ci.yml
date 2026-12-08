@@ -33,3 +33,6 @@ jobs:
 
       - name: Run tests
         run: npm test
+      
+      - name: Build Docker Image
+        run: docker build -t nodejs-cicd-demo:$GITHUB_SHA .
