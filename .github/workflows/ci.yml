@@ -83,6 +83,8 @@ jobs:
     needs: publish
     runs-on: ubuntu-latest
 
+    environment: "CI/CD Nodejs"
+
     permissions: {}
 
     steps:
