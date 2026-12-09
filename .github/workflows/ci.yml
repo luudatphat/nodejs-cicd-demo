@@ -1,11 +1,14 @@
 name: NodeJS CI
 
 on:
+  # Auto
   # push:
   #   branches: [master]
 
   # pull_request:
   #   branches: [master]
+
+  # Manual 
   workflow_dispatch:
 
 permissions:
@@ -46,8 +49,9 @@ jobs:
   # ==========================
   publish:
     needs: ci
-
+    # Auto
     # if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    # Manual
     if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 
     runs-on: ubuntu-latest
