@@ -14,7 +14,7 @@ app.get('/health', (req, res) => {
 app.get('/health-v2', (req, res) => {
   res.json({
     status: 'ok',
-    version: 'v2'
+    version: 'v3'
   });
 });
 
